@@ -90,6 +90,9 @@
   # The client is 32-bit; a bare package has no i686 GL driver to load.
   programs.steam.enable = true;
 
+  # Claude desktop downloads its own generic-linux claude-code builds.
+  programs.nix-ld.enable = true;
+
   programs.nh = {
     enable = true;
     flake = "/home/${user}/Projects/nixos-config";

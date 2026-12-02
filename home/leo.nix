@@ -112,6 +112,8 @@
         nixd
         nixfmt
         lua-language-server
+        basedpyright
+        ruff
         # nvim-treesitter builds parsers with these.
         tree-sitter
         gcc
