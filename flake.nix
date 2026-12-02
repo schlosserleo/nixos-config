@@ -17,7 +17,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     claude-desktop = {
-      url = "git+ssh://git@ssh.twinkspace.org:2222/Leo/claude-desktop-flake";
+      url = "git+https://git.twinkspace.org/Leo/claude-desktop-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

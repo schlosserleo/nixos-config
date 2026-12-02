@@ -34,11 +34,11 @@
         "rev": "cbc88cd6c1c8485e288d6f8aab6baea1537d1318",
         "revCount": 1,
         "type": "git",
-        "url": "ssh://git@ssh.twinkspace.org:2222/Leo/claude-desktop-flake"
+        "url": "https://git.twinkspace.org/Leo/claude-desktop-flake"
       },
       "original": {
         "type": "git",
-        "url": "ssh://git@ssh.twinkspace.org:2222/Leo/claude-desktop-flake"
+        "url": "https://git.twinkspace.org/Leo/claude-desktop-flake"
       }
     },
     "disko": {
