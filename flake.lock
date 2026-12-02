@@ -28,11 +28,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796211462,
-        "narHash": "sha256-fRecLfU2eIga/3RHzwIYY6EUPdDvmXvEs1GvKq4mDpc=",
+        "lastModified": 1796216696,
+        "narHash": "sha256-kq2BmgzNUy9efMpgWjJ9aveUguCAMj+CuI1ScOlKgWM=",
         "ref": "refs/heads/main",
-        "rev": "cbc88cd6c1c8485e288d6f8aab6baea1537d1318",
-        "revCount": 1,
+        "rev": "48f0578d7f150eb130ce70697d59690d80f62445",
+        "revCount": 4,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/claude-desktop-flake"
       },
