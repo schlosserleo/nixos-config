@@ -8,6 +8,7 @@
   imports = [
     ./airvpn.nix
     ./btrfs.nix
+    ./flatpak.nix
     ./gnome.nix
     ./users.nix
   ];
