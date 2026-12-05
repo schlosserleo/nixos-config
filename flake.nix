@@ -51,7 +51,6 @@
                 helium-flake.overlays.default
                 claude-desktop.overlays.default
                 (final: prev: {
-                  misterdownloadmanager = final.callPackage ./pkgs/misterdownloadmanager/package.nix { };
                   # obsidian.asar's app:// request filter dereferences `frame`, which newer
                   # electron leaves undefined for frameless requests -> crash on startup
                   obsidian = prev.obsidian.overrideAttrs (old: {
