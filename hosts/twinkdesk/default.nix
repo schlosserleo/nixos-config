@@ -47,7 +47,7 @@ in
     };
   };
 
-  environment.systemPackages = [ pkgs.nvtopPackages.nvidia ];
+  environment.systemPackages = [ pkgs.nvtop ];
 
   networking.firewall.allowedTCPPorts = [ 80 ];
 }
