@@ -29,7 +29,15 @@ in {
         toggle-fullscreen = ["<Super>f"];
       };
 
-      "org/gnome/shell".enabled-extensions = [ "appindicatorsupport@rgcjonas.gmail.com" ];
+      "org/gnome/shell" = {
+        enabled-extensions = [ "appindicatorsupport@rgcjonas.gmail.com" ];
+        favorite-apps = [
+          "helium.desktop"
+          "com.anthropic.Claude.desktop"
+          "org.gnome.Console.desktop"
+          "org.gnome.Nautilus.desktop"
+        ];
+      };
 
       "org/gnome/shell/keybindings" = {
         show-screenshot-ui = ["<Shift><Super>s"];
