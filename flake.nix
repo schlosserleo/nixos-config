@@ -20,10 +20,9 @@
       url = "git+https://git.twinkspace.org/Leo/claude-desktop-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    stamp = {
-      url = "git+https://git.twinkspace.org/Leo/stamp-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # No nixpkgs.follows: CI builds against the flake's own nixpkgs, and only
+    # those exact store paths are in its binary cache (see modules/common.nix).
+    stamp.url = "git+https://git.twinkspace.org/Leo/stamp-flake";
   };
 
   outputs =
@@ -35,7 +34,6 @@
       disko,
       helium-flake,
       claude-desktop,
-      stamp,
       ...
     }@inputs:
     let
@@ -55,7 +53,6 @@
               nixpkgs.overlays = [
                 helium-flake.overlays.default
                 claude-desktop.overlays.default
-                stamp.overlays.default
                 (final: prev: {
                   # obsidian.asar's app:// request filter dereferences `frame`, which newer
                   # electron leaves undefined for frameless requests -> crash on startup

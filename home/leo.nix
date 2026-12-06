@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 {
   imports = [
     ./console.nix
@@ -14,7 +14,7 @@
       ripgrep
       helium
       tutanota-desktop
-      stamp
+      inputs.stamp.packages.${pkgs.stdenv.hostPlatform.system}.stamp
       signal-desktop
       yubioath-flutter
       python3
