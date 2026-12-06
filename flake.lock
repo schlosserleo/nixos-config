@@ -62,6 +62,38 @@
         "type": "github"
       }
     },
+    "evolution-data-server-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796385186,
+        "narHash": "sha256-3Fwu7tjTASVgAlcugCRBKsmNbj6j46g0Ioyk/Uid7VM=",
+        "ref": "refs/heads/master",
+        "rev": "c51b7d3f956bd59d0ac6fbe1c3fece6c18e346b0",
+        "revCount": 18057,
+        "type": "git",
+        "url": "https://gitlab.gnome.org/GNOME/evolution-data-server.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://gitlab.gnome.org/GNOME/evolution-data-server.git"
+      }
+    },
+    "evolution-ews-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796221960,
+        "narHash": "sha256-X1zaYBB5GxwPuWcNJviBy4Db9OMQzXYMPN+reWr9uA0=",
+        "ref": "refs/heads/master",
+        "rev": "0d0c4772124736545cf4d92ef76a44ea8c7fac3e",
+        "revCount": 3226,
+        "type": "git",
+        "url": "https://gitlab.gnome.org/GNOME/evolution-ews.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://gitlab.gnome.org/GNOME/evolution-ews.git"
+      }
+    },
     "flake-schemas": {
       "locked": {
         "lastModified": 1780327564,
@@ -74,6 +106,22 @@
       "original": {
         "type": "tarball",
         "url": "https://flakehub.com/f/DeterminateSystems/flake-schemas/%3D0.5.0.tar.gz"
+      }
+    },
+    "gnome-calendar-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796381833,
+        "narHash": "sha256-ZrOD+FkdTshaSPm7UmmkLanfLIWSlQz6SbzUbY+gjq8=",
+        "ref": "refs/heads/main",
+        "rev": "046db6349ebbf9c75e69768628925a8247302ac0",
+        "revCount": 6159,
+        "type": "git",
+        "url": "https://gitlab.gnome.org/jbrummer/gnome-calendar.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://gitlab.gnome.org/jbrummer/gnome-calendar.git"
       }
     },
     "helium-flake": {
@@ -137,6 +185,23 @@
         "type": "github"
       }
     },
+    "libical-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794673124,
+        "narHash": "sha256-dPAz/pMLOCJIJrQoB+Uz99qiE8xJDCoQ6V+AooqK6bc=",
+        "owner": "libical",
+        "repo": "libical",
+        "rev": "db6945e79fc39e6b14c1f8450130ba18c6a1ae91",
+        "type": "github"
+      },
+      "original": {
+        "owner": "libical",
+        "ref": "v4.0.8",
+        "repo": "libical",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1796087880,
@@ -173,7 +238,49 @@
         "disko": "disko",
         "helium-flake": "helium-flake",
         "home-manager": "home-manager_2",
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_2",
+        "stamp": "stamp"
+      }
+    },
+    "stamp": {
+      "inputs": {
+        "evolution-data-server-src": "evolution-data-server-src",
+        "evolution-ews-src": "evolution-ews-src",
+        "gnome-calendar-src": "gnome-calendar-src",
+        "libical-src": "libical-src",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "stamp-src": "stamp-src"
+      },
+      "locked": {
+        "lastModified": 1796565440,
+        "narHash": "sha256-QaQdiDvIVhCNY9Cx1ucpPk21tVTpMia342D7P7vkJ8o=",
+        "ref": "refs/heads/main",
+        "rev": "f7f32e1ca565329168f632ad2a2b3abe2651ca63",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://git.twinkspace.org/Leo/stamp-flake"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.twinkspace.org/Leo/stamp-flake"
+      }
+    },
+    "stamp-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795945515,
+        "narHash": "sha256-Sf7L4CZPVnXF+qF3tZX/XEIk/TnfGuhea1h4JhBEdrQ=",
+        "ref": "refs/heads/main",
+        "rev": "06a3a77411423182e757db2b9d3c0954469f5f66",
+        "revCount": 485,
+        "type": "git",
+        "url": "https://gitlab.gnome.org/jbrummer/stamp.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://gitlab.gnome.org/jbrummer/stamp.git"
       }
     }
   },

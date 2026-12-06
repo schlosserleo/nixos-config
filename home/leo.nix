@@ -14,6 +14,7 @@
       ripgrep
       helium
       tutanota-desktop
+      stamp
       signal-desktop
       yubioath-flutter
       python3
