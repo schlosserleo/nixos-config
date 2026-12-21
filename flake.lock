@@ -7,11 +7,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796563011,
-        "narHash": "sha256-E2sry2tQ36NKNJRw9ggH866TuDv3V/ueMsF51C4Tf98=",
+        "lastModified": 1797750123,
+        "narHash": "sha256-CXXhQt+zOZBQ/pEFyawvVya2dyaUQGfw6y7Gr0rwmnk=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "02a2808eaaf3c2c57bd9735a37edab17d1e001cd",
+        "rev": "611deb678d88091ed5b2648c51636144043cbec6",
         "type": "github"
       },
       "original": {
@@ -28,11 +28,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796521591,
-        "narHash": "sha256-sj30Pgpxp4OmR1TK2V/jmm8TWz3MujvLapAfrwUEi48=",
+        "lastModified": 1797639511,
+        "narHash": "sha256-G59I8zl5e8F+5/tSjzyHKpdUj4SDXTYSMlwZxQSivxk=",
         "ref": "refs/heads/main",
-        "rev": "d820496ac4cd68dd75a202c3833d4b1f03d7e696",
-        "revCount": 6,
+        "rev": "ddc494f0cefaa98890e39fffb169b209afb96f20",
+        "revCount": 13,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/claude-desktop-flake"
       },
@@ -65,11 +65,11 @@
     "evolution-data-server-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796385186,
-        "narHash": "sha256-3Fwu7tjTASVgAlcugCRBKsmNbj6j46g0Ioyk/Uid7VM=",
+        "lastModified": 1797584761,
+        "narHash": "sha256-MprB4SYOxDYMzEFsXkAkKgvBouggr/BvGNCVR2nWwRc=",
         "ref": "refs/heads/master",
-        "rev": "c51b7d3f956bd59d0ac6fbe1c3fece6c18e346b0",
-        "revCount": 18057,
+        "rev": "6d84f593b52b732f611266e4bbffd4b062735ecf",
+        "revCount": 18087,
         "type": "git",
         "url": "https://gitlab.gnome.org/GNOME/evolution-data-server.git"
       },
@@ -81,11 +81,11 @@
     "evolution-ews-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796221960,
-        "narHash": "sha256-X1zaYBB5GxwPuWcNJviBy4Db9OMQzXYMPN+reWr9uA0=",
+        "lastModified": 1796922579,
+        "narHash": "sha256-8aHAfYWlRMiNjs0zftis9Nmdd1ddnQn+YgVDjRncEQM=",
         "ref": "refs/heads/master",
-        "rev": "0d0c4772124736545cf4d92ef76a44ea8c7fac3e",
-        "revCount": 3226,
+        "rev": "84a9b186866659dca7939fc6bbe97fb6b64937c3",
+        "revCount": 3231,
         "type": "git",
         "url": "https://gitlab.gnome.org/GNOME/evolution-ews.git"
       },
@@ -131,11 +131,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796402385,
-        "narHash": "sha256-G+6tzjrnetAh5pmuQhcl/43fukVOTbxctDE1cpju1kY=",
+        "lastModified": 1797604894,
+        "narHash": "sha256-gfy0WLkhKqyWZ35ar75zTik7xpjmbXxo1ZGZ1Xa2Rjk=",
         "owner": "oxcl",
         "repo": "nix-flake-helium-browser",
-        "rev": "a3871e081775bc997ced21f51235f55d2ef8d710",
+        "rev": "9db24f88937943a467cf628b225264df0947555b",
         "type": "github"
       },
       "original": {
@@ -152,11 +152,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796531898,
-        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+        "lastModified": 1797701612,
+        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
         "type": "github"
       },
       "original": {
@@ -172,11 +172,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796531898,
-        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+        "lastModified": 1797815796,
+        "narHash": "sha256-DVhh6FBWhNCP/NzgtHKktI8FXm163JDjpX1DCwShFcg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+        "rev": "1292bd7ad19090ec8257dbbc5ad5eda19e065f0a",
         "type": "github"
       },
       "original": {
@@ -204,11 +204,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -217,11 +217,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -233,11 +233,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -268,11 +268,11 @@
         "stamp-src": "stamp-src"
       },
       "locked": {
-        "lastModified": 1796566814,
-        "narHash": "sha256-CWFR3pVTpj3IPpUIPOrSCzXxWXOLJSt5JCSs8eDq9jA=",
+        "lastModified": 1797655636,
+        "narHash": "sha256-sF8PLvxSKWnfoUEIpQDbGg1oMh0Gg3XeoQOwX4ud+Mw=",
         "ref": "refs/heads/main",
-        "rev": "8a20abd6cf005b8630899f9d6d5c9a7278454dbb",
-        "revCount": 3,
+        "rev": "6a8365d786522ca5da5a5c01b0153936c7fb1543",
+        "revCount": 14,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/stamp-flake"
       },
@@ -284,11 +284,11 @@
     "stamp-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795945515,
-        "narHash": "sha256-Sf7L4CZPVnXF+qF3tZX/XEIk/TnfGuhea1h4JhBEdrQ=",
+        "lastModified": 1797608308,
+        "narHash": "sha256-iTLFrd8Q/qesiHh8dCtXQVsWNBDtUMTTG2HHHSWTfM8=",
         "ref": "refs/heads/main",
-        "rev": "06a3a77411423182e757db2b9d3c0954469f5f66",
-        "revCount": 485,
+        "rev": "4829a893632af852c222d62a078ce2906155b1eb",
+        "revCount": 581,
         "type": "git",
         "url": "https://gitlab.gnome.org/jbrummer/stamp.git"
       },
