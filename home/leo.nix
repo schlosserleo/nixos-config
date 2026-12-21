@@ -105,6 +105,31 @@
       };
     };
 
+    ssh =
+      let
+        # tailnet name, public v4/v6 and public DNS name of the same box
+        twinkspace = "twinkspace,twinkspace.*.ts.net,178.104.253.143,2a01:4f8:1c18:ee0d::1,ssh.twinkspace.org";
+      in
+      {
+        enable = true;
+        enableDefaultConfig = false;
+        # sshd (22) and forgejo (2222) share these names and ssh_config
+        # can't match on port, hence the exec.
+        settings = {
+          forgejo = {
+            header = ''Match host ${twinkspace} exec "test %p = 2222"'';
+            User = "git";
+            IdentityFile = "~/.ssh/id_rsa_forgejo";
+            IdentitiesOnly = true;
+          };
+          twinkspace = {
+            header = ''Match host ${twinkspace} exec "test %p != 2222"'';
+            IdentityFile = "~/.ssh/id_twinkspace";
+            IdentitiesOnly = true;
+          };
+        };
+      };
+
     neovim = {
       enable = true;
       defaultEditor = true;
