@@ -10,6 +10,7 @@
     packages = with pkgs; [
       claude-code
       claude-desktop
+      cheese-chess
       fastfetch
       ripgrep
       helium

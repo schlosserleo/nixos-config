@@ -21,6 +21,27 @@
         "type": "github"
       }
     },
+    "cheese": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1797850584,
+        "narHash": "sha256-IuS+0tmJ+tJSl/sFSQgiG5Webx1qe3CIfZCxMXzRJLQ=",
+        "ref": "refs/heads/master",
+        "rev": "9da9c496c86683c76d7bdc839c48251e9ae4987a",
+        "revCount": 83,
+        "type": "git",
+        "url": "ssh://git@ssh.twinkspace.org:2222/Leo/cheese.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@ssh.twinkspace.org:2222/Leo/cheese.git"
+      }
+    },
     "claude-desktop": {
       "inputs": {
         "nixpkgs": [
@@ -250,12 +271,34 @@
     "root": {
       "inputs": {
         "chaotic": "chaotic",
+        "cheese": "cheese",
         "claude-desktop": "claude-desktop",
         "disko": "disko",
         "helium-flake": "helium-flake",
         "home-manager": "home-manager_2",
         "nixpkgs": "nixpkgs_2",
         "stamp": "stamp"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "cheese",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797842411,
+        "narHash": "sha256-8nGcDiriZBI7ROvf+UuLGXMeDtNvRxAADfAHt90TKMo=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "eb3ba250edb172dd250eb0665c8e46b39f6a7e8d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
       }
     },
     "stamp": {
