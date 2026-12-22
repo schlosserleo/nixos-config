@@ -73,3 +73,14 @@ fprintd-enroll
 
 The public key and its ultimate trust come from `home/gpgpub.key`. The secret
 key does not live here — restore it from the YubiKey with `gpg --card-status`.
+
+### Forgejo access for Claude
+
+`forgejo-mcp-twinkspace` (in `home/leo.nix`) lets Claude work on issues and pull
+requests as the Forgejo user `claude`. The token stays out of the Nix store.
+Create one per device under the `claude` account (`issue` and `repository` read
+and write, `user` read), then:
+
+```
+bash -c 'umask 077; mkdir -p ~/.config/forgejo-mcp; read -rsp "Token: " t; printf %s "$t" > ~/.config/forgejo-mcp/token'
+```

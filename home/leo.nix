@@ -24,6 +24,23 @@
       yt-dlp
       ffmpeg
       libreoffice
+      # MCP server for Claude, started by .mcp.json in the project. The token
+      # stays out of the Nix store, see README.
+      (writeShellApplication {
+        name = "forgejo-mcp-twinkspace";
+        runtimeInputs = [ forgejo-mcp ];
+        text = ''
+          token_file="''${XDG_CONFIG_HOME:-$HOME/.config}/forgejo-mcp/token"
+          if [ ! -s "$token_file" ]; then
+            echo "forgejo-mcp-twinkspace: no token in $token_file" >&2
+            exit 1
+          fi
+          FORGEJO_ACCESS_TOKEN="$(<"$token_file")"
+          export FORGEJO_ACCESS_TOKEN
+          export FORGEJO_URL="https://git.twinkspace.org"
+          exec forgejo-mcp --transport stdio
+        '';
+      })
     ];
   };
 
