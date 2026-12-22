@@ -11,6 +11,8 @@
       claude-code
       claude-desktop
       antigravity-ide
+      antigravity-hub
+      antigravity-cli
       cheese-chess
       fastfetch
       ripgrep
