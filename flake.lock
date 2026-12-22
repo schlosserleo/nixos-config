@@ -7,11 +7,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797750123,
-        "narHash": "sha256-CXXhQt+zOZBQ/pEFyawvVya2dyaUQGfw6y7Gr0rwmnk=",
+        "lastModified": 1797865545,
+        "narHash": "sha256-KXbFfAkdui/gqypz3alYHw5+dDwehY00+tIn5sHQfms=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "611deb678d88091ed5b2648c51636144043cbec6",
+        "rev": "3eb02cf7a326f316e2a3d6b427481a54f70dae53",
         "type": "github"
       },
       "original": {
@@ -29,11 +29,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797850584,
-        "narHash": "sha256-IuS+0tmJ+tJSl/sFSQgiG5Webx1qe3CIfZCxMXzRJLQ=",
+        "lastModified": 1797922589,
+        "narHash": "sha256-ChrnQDHqA4123iVfLeGIy0fWHbmlCtHylTHu5r5X720=",
         "ref": "refs/heads/master",
-        "rev": "9da9c496c86683c76d7bdc839c48251e9ae4987a",
-        "revCount": 83,
+        "rev": "b4df2953fe80c57f0c76d841986f4e40c22e8acd",
+        "revCount": 87,
         "type": "git",
         "url": "ssh://git@ssh.twinkspace.org:2222/Leo/cheese.git"
       },
@@ -49,11 +49,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797639511,
-        "narHash": "sha256-G59I8zl5e8F+5/tSjzyHKpdUj4SDXTYSMlwZxQSivxk=",
+        "lastModified": 1797884295,
+        "narHash": "sha256-A3pRyH5dDDqY5jdzUnH1GtfhT71hqnScus3F1rR6TIo=",
         "ref": "refs/heads/main",
-        "rev": "ddc494f0cefaa98890e39fffb169b209afb96f20",
-        "revCount": 13,
+        "rev": "6d8d69854a28e0f66c7b2762a2988f5fd0fa5990",
+        "revCount": 14,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/claude-desktop-flake"
       },
@@ -173,11 +173,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797701612,
-        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
+        "lastModified": 1797815796,
+        "narHash": "sha256-DVhh6FBWhNCP/NzgtHKktI8FXm163JDjpX1DCwShFcg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
+        "rev": "1292bd7ad19090ec8257dbbc5ad5eda19e065f0a",
         "type": "github"
       },
       "original": {
@@ -193,11 +193,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797815796,
-        "narHash": "sha256-DVhh6FBWhNCP/NzgtHKktI8FXm163JDjpX1DCwShFcg=",
+        "lastModified": 1797920665,
+        "narHash": "sha256-yZuW6rHmTeupJsav/wrLQDd98EelpRHY67BN71h4G/A=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "1292bd7ad19090ec8257dbbc5ad5eda19e065f0a",
+        "rev": "69436795f4d77a0db0af50be012a19f746a44517",
         "type": "github"
       },
       "original": {
