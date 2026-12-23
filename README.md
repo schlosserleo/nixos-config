@@ -5,8 +5,8 @@ automatically by `flake.nix`, so adding a machine means adding a directory.
 
 | host | machine | notes |
 | --- | --- | --- |
-| `twinkdesk` | desktop, NVIDIA | hibernates to a 64G swapfile |
-| `twinkpad` | ThinkPad X13 Gen 4, AMD | s2idle only, so hibernation is load-bearing |
+| `twinkdesk` | desktop, NVIDIA | |
+| `twinkpad` | ThinkPad X13 Gen 4, AMD | s2idle only; shares a 100M ESP with Windows |
 | `vm` | throwaway | |
 
 `modules/` is shared by all hosts, `home/` is home-manager for `leo`, and
@@ -26,27 +26,13 @@ nh os switch
    nix run github:nix-community/disko -- --mode disko --flake .#<host>
    ```
 
-   `hosts/<host>/disko.nix` addresses the disk by `by-partuuid`, so point it at
-   the new disk before running this.
+   `hosts/<host>/disko.nix` addresses the disk by a `/dev/disk/by-*`
+   path, so point it at the new disk before running this.
 
 2. `nixos-install --flake .#<host>`
 
 3. Reboot, then finish the steps below. Until they are done the machine boots
    fine but a few units stay red.
-
-### Hibernation
-
-The swapfile offset cannot be known before the filesystem exists, so a fresh
-host has no `resume_offset` and `check-resume-offset` fails on purpose. Read the
-real offset and put it in `hosts/<host>/default.nix`:
-
-```
-sudo btrfs inspect-internal map-swapfile -r /swap/swapfile
-```
-
-`boot.resumeDevice` is the UUID of the btrfs filesystem itself, from
-`findmnt -no UUID /`. The check re-runs on every boot and will say so if a
-balance ever moves the swapfile.
 
 ### AirVPN
 

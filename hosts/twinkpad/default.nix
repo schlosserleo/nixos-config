@@ -20,9 +20,8 @@ in
     }
   ];
 
-  # The 100M ESP is shared with Windows and holds one ~45M generation. New
-  # files are copied before old ones are pruned, and running out of space
-  # silently truncates the initrd.
+  # The 100M ESP is shared with Windows and has room for one ~45M generation,
+  # so the boot menu offers no rollback.
   boot.loader.systemd-boot.configurationLimit = 1;
 
   services.fprintd.enable = true;

@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 let
-  # 595 (beta/production) does not build against kernel 7.2, which dropped
-  # linux/of_gpio.h; 610 is the first release that compiles there.
+  # Follows the new-feature branch whenever it is ahead of production. The
+  # CachyOS kernel has outrun production before: 595 did not build against 7.2.
   nvidiaPackage = config.boot.kernelPackages.nvidiaPackages.latest;
 in
 {
