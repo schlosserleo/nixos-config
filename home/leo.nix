@@ -13,6 +13,7 @@
       antigravity-ide
       antigravity-hub
       antigravity-cli
+      antigravity-acp
       cheese-chess
       fastfetch
       ripgrep
