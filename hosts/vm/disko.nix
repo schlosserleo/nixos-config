@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ ... }:
 let
   opts = [ "compress=zstd" "noatime" ];
 in
@@ -56,6 +56,4 @@ in
       };
     };
   };
-
-  fileSystems."/var/log".neededForBoot = lib.mkForce true;
 }

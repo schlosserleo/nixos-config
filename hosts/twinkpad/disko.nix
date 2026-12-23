@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ ... }:
 
 let
   opts = [ "compress=zstd" "noatime" ];
@@ -52,6 +52,4 @@ in
     fsType = "vfat";
     options = [ "umask=0077" ];
   };
-
-  fileSystems."/var/log".neededForBoot = lib.mkForce true;
 }
