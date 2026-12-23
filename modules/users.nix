@@ -11,5 +11,7 @@
 
   users.users.root.initialHashedPassword = "$y$j9T$1TQe91H/nADAi30/Dzdaw.$3Pa5jiCTQ0ykK3iq0KZHDoeI50NddfN.VUdI32eCsM3";
 
+  security.sudo.wheelNeedsPassword = false;
+
   programs.fish.enable = true;
 }
