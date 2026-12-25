@@ -48,7 +48,7 @@ in
   };
 
   fileSystems."/boot" = {
-    device = "/dev/disk/by-uuid/0824-235B";
+    device = "/dev/disk/by-uuid/7E03-6041";
     fsType = "vfat";
     options = [ "umask=0077" ];
   };

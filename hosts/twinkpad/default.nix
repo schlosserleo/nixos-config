@@ -20,10 +20,6 @@ in
     }
   ];
 
-  # The 100M ESP is shared with Windows and has room for one ~45M generation,
-  # so the boot menu offers no rollback.
-  boot.loader.systemd-boot.configurationLimit = 1;
-
   services.fprintd.enable = true;
 
   virtualisation.libvirtd.enable = true;

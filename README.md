@@ -6,7 +6,7 @@ automatically by `flake.nix`, so adding a machine means adding a directory.
 | host | machine | notes |
 | --- | --- | --- |
 | `twinkdesk` | desktop, NVIDIA | |
-| `twinkpad` | ThinkPad X13 Gen 4, AMD | s2idle only; shares a 100M ESP with Windows |
+| `twinkpad` | ThinkPad X13 Gen 4, AMD | s2idle only |
 | `vm` | throwaway | |
 
 `modules/` is shared by all hosts, `home/` is home-manager for `leo`, and
