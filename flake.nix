@@ -20,9 +20,8 @@
       url = "git+https://git.twinkspace.org/Leo/claude-desktop-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # Private, so over SSH: every host that builds this config needs a key for the forgejo.
     cheese = {
-      url = "git+ssh://git@ssh.twinkspace.org:2222/Leo/cheese.git";
+      url = "git+https://git.twinkspace.org/Leo/cheese";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # No nixpkgs.follows: CI builds against the flake's own nixpkgs, and only
