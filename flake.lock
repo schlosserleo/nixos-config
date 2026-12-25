@@ -29,11 +29,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1798131467,
-        "narHash": "sha256-CvT45hhaojo8feM01S5hl1cRD9hDodwpIvd4k/suhuY=",
+        "lastModified": 1798223803,
+        "narHash": "sha256-YQNH/slc2p223lCZ2l898IvZnYQku7PTsGtS5o/W6TU=",
         "ref": "refs/heads/master",
-        "rev": "42357e04a3a1b955566a1357b27005b87498c02c",
-        "revCount": 217,
+        "rev": "7ef1e2e63f7926c9dd5daf1b7b20b169c631e650",
+        "revCount": 238,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/cheese"
       },
