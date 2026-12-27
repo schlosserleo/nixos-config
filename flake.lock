@@ -7,11 +7,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1798055289,
-        "narHash": "sha256-ENcQ22dtpr6s6vE/osQKPYX+6T01S3nnVhlVExdodNI=",
+        "lastModified": 1798201242,
+        "narHash": "sha256-81/Ly1WBAFn4yGXlW3pB2ngqM+4u1oRGnUr8cy+/hxk=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "dc8f158e0b46a039f5dbcd3d4395ed69ceaef1b0",
+        "rev": "67359755c42ac613e66fde6678ae38dfbaada062",
         "type": "github"
       },
       "original": {
@@ -29,11 +29,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1798223803,
-        "narHash": "sha256-YQNH/slc2p223lCZ2l898IvZnYQku7PTsGtS5o/W6TU=",
+        "lastModified": 1798311083,
+        "narHash": "sha256-oOEfUhXvgvG7rDbryCj1DjOKlrcI4LUsenpaar/MhHI=",
         "ref": "refs/heads/master",
-        "rev": "7ef1e2e63f7926c9dd5daf1b7b20b169c631e650",
-        "revCount": 238,
+        "rev": "9426dc620bf8c3ee1e51f35df3cf463145eb13f6",
+        "revCount": 385,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/cheese"
       },
@@ -49,11 +49,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797985095,
-        "narHash": "sha256-73wBtusVA5Dcf4NCI8jdUQw6VLbh0rMA1UmKvP+UOOM=",
+        "lastModified": 1798157879,
+        "narHash": "sha256-K3O8eq5IV+Ch72Diq1CuVIcR56ULRQzAeAhugxxmqC4=",
         "ref": "refs/heads/main",
-        "rev": "16ae3260e3e9271267629d70a9af36ad85cac6f4",
-        "revCount": 15,
+        "rev": "c30436622b689d6bdd1694f3197d201f3b911ecf",
+        "revCount": 16,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/claude-desktop-flake"
       },
@@ -173,11 +173,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797947730,
-        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
+        "lastModified": 1798081427,
+        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
         "type": "github"
       },
       "original": {
@@ -193,11 +193,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798081427,
-        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
+        "lastModified": 1798249372,
+        "narHash": "sha256-yM6W4sQ/zq3zhPxuGWHf+3YWEmdH2kLDiOzrBLToFt4=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
+        "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
         "type": "github"
       },
       "original": {
@@ -238,11 +238,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
@@ -254,11 +254,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
@@ -311,11 +311,11 @@
         "stamp-src": "stamp-src"
       },
       "locked": {
-        "lastModified": 1797655636,
-        "narHash": "sha256-sF8PLvxSKWnfoUEIpQDbGg1oMh0Gg3XeoQOwX4ud+Mw=",
+        "lastModified": 1798260404,
+        "narHash": "sha256-IYdBYvm6v9KcRWIh7qe744QL2nEq3nsGMYZbFEkhxys=",
         "ref": "refs/heads/main",
-        "rev": "6a8365d786522ca5da5a5c01b0153936c7fb1543",
-        "revCount": 14,
+        "rev": "69a1a9cfffc3d03574b504f4e9c49ce243887704",
+        "revCount": 15,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/stamp-flake"
       },
