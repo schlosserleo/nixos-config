@@ -22,6 +22,12 @@ in
 
   services.fprintd.enable = true;
 
+  # Remote access, tailnet only. GNOME refuses RDP while the screen is locked;
+  # SSH in and run `sudo loginctl unlock-sessions` first.
+  services.tailscale.extraSetFlags = [ "--ssh" ];
+  networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 3389 ];
+  systemd.user.services.gnome-remote-desktop.wantedBy = [ "gnome-session.target" ];
+
   virtualisation.libvirtd.enable = true;
   programs.virt-manager.enable = true;
   users.users.${user}.extraGroups = [
@@ -34,7 +40,12 @@ in
     android-studio
     android-tools
     nodejs
+    ifuse
+    libimobiledevice
   ];
+
+  # iPad over USB: pairing and file sharing.
+  services.usbmuxd.enable = true;
 
   services.udev.extraRules = ''
     ACTION=="add", SUBSYSTEM=="power_supply", KERNEL=="BAT0", ATTR{charge_control_start_threshold}="${toString chargeStart}", ATTR{charge_control_end_threshold}="${toString chargeEnd}"
@@ -58,6 +69,14 @@ in
         };
 
         "org/gnome/desktop/session".idle-delay = lib.hm.gvariant.mkUint32 900;
+
+        "org/gnome/desktop/remote-desktop/rdp" = {
+          enable = true;
+          view-only = false;
+          negotiate-port = false;
+          tls-cert = "/home/${user}/.local/share/gnome-remote-desktop/rdp-tls.crt";
+          tls-key = "/home/${user}/.local/share/gnome-remote-desktop/rdp-tls.key";
+        };
 
         "org/gnome/settings-daemon/plugins/media-keys".screensaver = [ "<Super>l" ];
 
