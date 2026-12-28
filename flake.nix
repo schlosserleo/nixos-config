@@ -2,7 +2,9 @@
   description = "multi-host nixos config";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    # The nixpkgs that the packages in nix-cache are built with, so that they
+    # fit and no library is there twice. Moves with `nix flake update nix-cache`.
+    nixpkgs.follows = "nix-cache/nixpkgs";
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -21,11 +23,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # cheese and Stamp, prebuilt (see modules/base.nix).
-    nix-cache = {
-      url = "git+https://git.twinkspace.org/Leo/nix-cache";
-      # Otherwise cheese brings its own copy of GTK and everything below it.
-      inputs.cheese.inputs.nixpkgs.follows = "nixpkgs";
-    };
+    nix-cache.url = "git+https://git.twinkspace.org/Leo/nix-cache";
   };
 
   outputs =
