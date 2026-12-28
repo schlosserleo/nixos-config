@@ -29,11 +29,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1798311083,
-        "narHash": "sha256-oOEfUhXvgvG7rDbryCj1DjOKlrcI4LUsenpaar/MhHI=",
-        "ref": "refs/heads/master",
-        "rev": "9426dc620bf8c3ee1e51f35df3cf463145eb13f6",
-        "revCount": 385,
+        "lastModified": 1798323357,
+        "narHash": "sha256-9VaOvWsWqeE36uPVDjO3ORnphk5wIRKUW62uFrNgT4M=",
+        "ref": "refs/tags/v0.11.2",
+        "rev": "d346bd78a0af79f13e9c061e462dc8293c926758",
+        "revCount": 392,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/cheese"
       },
@@ -86,11 +86,11 @@
     "evolution-data-server-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797584761,
-        "narHash": "sha256-MprB4SYOxDYMzEFsXkAkKgvBouggr/BvGNCVR2nWwRc=",
+        "lastModified": 1798299462,
+        "narHash": "sha256-SygjoUj1P4bvMV/NgKQtqq80rri8VNrIJjc6ayEOFaA=",
         "ref": "refs/heads/master",
-        "rev": "6d84f593b52b732f611266e4bbffd4b062735ecf",
-        "revCount": 18087,
+        "rev": "e1fd081800b164c470865288d3f28af6d9cb1393",
+        "revCount": 18088,
         "type": "git",
         "url": "https://gitlab.gnome.org/GNOME/evolution-data-server.git"
       },
@@ -102,11 +102,11 @@
     "evolution-ews-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796922579,
-        "narHash": "sha256-8aHAfYWlRMiNjs0zftis9Nmdd1ddnQn+YgVDjRncEQM=",
+        "lastModified": 1798299386,
+        "narHash": "sha256-VrJachx0kW3YnBJaoAqifHhvqW2FcuxgvwORMAeYSjU=",
         "ref": "refs/heads/master",
-        "rev": "84a9b186866659dca7939fc6bbe97fb6b64937c3",
-        "revCount": 3231,
+        "rev": "f33898d096c86011e64e559dae14f481f5fa42c0",
+        "revCount": 3232,
         "type": "git",
         "url": "https://gitlab.gnome.org/GNOME/evolution-ews.git"
       },
@@ -223,6 +223,25 @@
         "type": "github"
       }
     },
+    "nix-cache": {
+      "inputs": {
+        "cheese": "cheese",
+        "stamp": "stamp"
+      },
+      "locked": {
+        "lastModified": 1798427505,
+        "narHash": "sha256-l+9J2EK0SRzZQwxHDS9AsD0YBGqKPxY+1sZqsDa+9SA=",
+        "ref": "refs/heads/main",
+        "rev": "a4e21bb89769c528945868ef9785ef4349891162",
+        "revCount": 2,
+        "type": "git",
+        "url": "https://git.twinkspace.org/Leo/nix-cache"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.twinkspace.org/Leo/nix-cache"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1797460341,
@@ -271,18 +290,18 @@
     "root": {
       "inputs": {
         "chaotic": "chaotic",
-        "cheese": "cheese",
         "claude-desktop": "claude-desktop",
         "disko": "disko",
         "helium-flake": "helium-flake",
         "home-manager": "home-manager_2",
-        "nixpkgs": "nixpkgs_2",
-        "stamp": "stamp"
+        "nix-cache": "nix-cache",
+        "nixpkgs": "nixpkgs_3"
       }
     },
     "rust-overlay": {
       "inputs": {
         "nixpkgs": [
+          "nix-cache",
           "cheese",
           "nixpkgs"
         ]
@@ -307,15 +326,15 @@
         "evolution-ews-src": "evolution-ews-src",
         "gnome-calendar-src": "gnome-calendar-src",
         "libical-src": "libical-src",
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": "nixpkgs_2",
         "stamp-src": "stamp-src"
       },
       "locked": {
-        "lastModified": 1798260404,
-        "narHash": "sha256-IYdBYvm6v9KcRWIh7qe744QL2nEq3nsGMYZbFEkhxys=",
+        "lastModified": 1798346812,
+        "narHash": "sha256-IJWKCBnHCpESOYkpWkd+GMvC+phLu5ALTrtyh5Davew=",
         "ref": "refs/heads/main",
-        "rev": "69a1a9cfffc3d03574b504f4e9c49ce243887704",
-        "revCount": 15,
+        "rev": "02eca1a8d655b9e6f3b59af8906e7e4e958b0af0",
+        "revCount": 16,
         "type": "git",
         "url": "https://git.twinkspace.org/Leo/stamp-flake"
       },

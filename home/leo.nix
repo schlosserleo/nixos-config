@@ -14,12 +14,12 @@
       antigravity-hub
       antigravity-cli
       antigravity-acp
-      cheese-chess
+      inputs.nix-cache.packages.${pkgs.stdenv.hostPlatform.system}.cheese-chess
       fastfetch
       ripgrep
       helium
       tutanota-desktop
-      inputs.stamp.packages.${pkgs.stdenv.hostPlatform.system}.stamp
+      inputs.nix-cache.packages.${pkgs.stdenv.hostPlatform.system}.stamp
       signal-desktop
       yubioath-flutter
       python3

@@ -50,10 +50,15 @@
   nixpkgs.config.allowUnfree = true;
 
   nix = {
-    settings.experimental-features = [
-      "nix-command"
-      "flakes"
-    ];
+    settings = {
+      experimental-features = [
+        "nix-command"
+        "flakes"
+      ];
+      # Prebuilt cheese and Stamp, published by nix-cache's CI.
+      extra-substituters = [ "https://git.twinkspace.org/Leo/nix-cache/raw/branch/cache" ];
+      extra-trusted-public-keys = [ "twinkspace-1:k0uIf8dvLghg2BKqtzv6xSriiWiAzTUNf9ZBZxgVh4I=" ];
+    };
     gc = {
       automatic = true;
       dates = "weekly";
