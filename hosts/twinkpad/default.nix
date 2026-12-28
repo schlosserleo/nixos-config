@@ -30,6 +30,8 @@ in
 
   virtualisation.libvirtd.enable = true;
   programs.virt-manager.enable = true;
+  # Privileged helper virt-manager needs to pass USB devices through to VMs.
+  virtualisation.spiceUSBRedirection.enable = true;
   users.users.${user}.extraGroups = [
     "libvirtd"
     "adbusers"
