@@ -49,6 +49,9 @@
         lib.filterAttrs (_: type: type == "directory") (builtins.readDir ./hosts)
       );
 
+      # These get modules/base.nix only: no GNOME, no home-manager.
+      minimalHosts = [ "vm-plasma" ];
+
       mkHost =
         hostname:
         lib.nixosSystem {
@@ -76,8 +79,11 @@
             }
             disko.nixosModules.disko
             ./hosts/${hostname}
-            ./modules/common.nix
+            ./modules/base.nix
             { networking.hostName = lib.mkDefault hostname; }
+          ]
+          ++ lib.optionals (!lib.elem hostname minimalHosts) [
+            ./modules/common.nix
             chaotic.nixosModules.default
             home-manager.nixosModules.home-manager
             {

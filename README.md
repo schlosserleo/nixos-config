@@ -1,6 +1,6 @@
 # nixos-config
 
-Flake-based NixOS for three hosts. Every directory under `hosts/` is picked up
+Flake-based NixOS for four hosts. Every directory under `hosts/` is picked up
 automatically by `flake.nix`, so adding a machine means adding a directory.
 
 | host | machine | notes |
@@ -8,9 +8,13 @@ automatically by `flake.nix`, so adding a machine means adding a directory.
 | `twinkdesk` | desktop, NVIDIA | |
 | `twinkpad` | ThinkPad X13 Gen 4, AMD | s2idle only |
 | `vm` | throwaway | |
+| `vm-plasma` | QEMU/KVM guest, minimal KDE Plasma | needs UEFI firmware and a virtio disk |
 
 `modules/` is shared by all hosts, `home/` is home-manager for `leo`, and
 `hosts/<name>/` holds only what is true of that one machine.
+
+Hosts listed in `minimalHosts` in `flake.nix` get only `modules/base.nix`, not
+the full desktop in `modules/common.nix`, and no home-manager.
 
 ## Rebuilding
 
