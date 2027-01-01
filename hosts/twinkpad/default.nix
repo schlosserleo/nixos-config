@@ -1,9 +1,34 @@
-{ pkgs, user, ... }:
+{
+  lib,
+  pkgs,
+  user,
+  ...
+}:
 let
   # Bracketed so the EC does not cycle the pack between 79 and 80 on the dock.
   chargeStart = 75;
   chargeEnd = 80;
   battery = "/sys/class/power_supply/BAT0";
+
+  # linux-firmware 20261224 ships a WCN6855 image (3.6510.45) that never
+  # leaves the boot loader on this card ("failed to power up mhi: -110"), and
+  # the card then stays dead until a cold boot. This is 3.6510.41 from
+  # 20261124. Drop the pin once NixOS/nixpkgs#608412 is fixed.
+  wcn6855Firmware =
+    pkgs.runCommand "ath11k-wcn6855-amss-20261124"
+      {
+        src = pkgs.fetchurl {
+          url = "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/20261124/ath11k/WCN6855/hw2.0/amss.bin";
+          hash = "sha256-4Ssj3cS40tKhCmUaXW/c0A9g/K6ITSz12tF2JyEfzf0=";
+        };
+      }
+      ''
+        dir=$out/lib/firmware/ath11k/WCN6855
+        install -Dm444 $src $dir/hw2.0/amss.bin
+        # The card is hw2.1, which linux-firmware links to the hw2.0 image.
+        mkdir $dir/hw2.1
+        ln -s ../hw2.0/amss.bin $dir/hw2.1/amss.bin
+      '';
 in
 {
   imports = [
@@ -19,6 +44,9 @@ in
       priority = 0;
     }
   ];
+
+  # First in the list wins over linux-firmware.
+  hardware.firmware = lib.mkBefore [ wcn6855Firmware ];
 
   services.fprintd.enable = true;
 
