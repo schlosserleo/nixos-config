@@ -57,19 +57,6 @@
               nixpkgs.overlays = [
                 helium-flake.overlays.default
                 claude-desktop.overlays.default
-                (final: prev: {
-                  # obsidian.asar's app:// request filter dereferences `frame`, which newer
-                  # electron leaves undefined for frameless requests -> crash on startup
-                  obsidian = prev.obsidian.overrideAttrs (old: {
-                    postInstall = (old.postInstall or "") + ''
-                      ${final.asar}/bin/asar extract $out/share/obsidian/obsidian.asar obsidian-src
-                      substituteInPlace obsidian-src/main.js \
-                        --replace-fail "let{frame:d,url:g}=i,C=d.origin" "let{frame:d,url:g}=i,C=d?.origin"
-                      chmod u+w $out/share/obsidian/obsidian.asar
-                      ${final.asar}/bin/asar pack obsidian-src $out/share/obsidian/obsidian.asar
-                    '';
-                  });
-                })
               ];
             }
             disko.nixosModules.disko
