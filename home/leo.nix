@@ -13,7 +13,6 @@
       antigravity-ide
       antigravity-hub
       antigravity-cli
-      antigravity-acp
       inputs.nix-cache.packages.${pkgs.stdenv.hostPlatform.system}.cheese-chess
       fastfetch
       ripgrep
@@ -21,6 +20,7 @@
       tutanota-desktop
       inputs.nix-cache.packages.${pkgs.stdenv.hostPlatform.system}.stamp
       signal-desktop
+      fractal
       yubioath-flutter
       python3
       tealdeer
